@@ -1,0 +1,2 @@
+ALTER TABLE conserto ADD COLUMN cor VARCHAR(50);
+
